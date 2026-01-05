@@ -1,0 +1,340 @@
+frase,categoria
+"Si realmente me amaras, harías esto por mí.",manipulacion
+"Entiendo que tienes tus propias prioridades y las respeto.",no_manipulacion
+"Todos tus amigos piensan que eres un perdedor.",manipulacion
+"Me gustaría conocer tu opinión sobre este tema.",no_manipulacion
+"Después de todo lo que he hecho por ti, me debes esto.",manipulacion
+"Aprecio mucho tu ayuda, pero no te sientes obligado.",no_manipulacion
+"Eres demasiado sensible, siempre exageras todo.",manipulacion
+"Veo que esto te afecta, ¿quieres hablar de ello?",no_manipulacion
+"Si no haces lo que te digo, te vas a arrepentir.",manipulacion
+"Podemos buscar una solución que funcione para ambos.",no_manipulacion
+"Nadie más te va a querer como yo te quiero.",manipulacion
+"Valoro nuestra relación y quiero que seas feliz.",no_manipulacion
+"Tú tienes la culpa de que yo reaccione así.",manipulacion
+"Reconozco que mi reacción no fue la adecuada.",no_manipulacion
+"Eres igual que tu madre/padre, nunca cambias.",manipulacion
+"Cada persona es única y tiene su propio camino.",no_manipulacion
+"Haz lo que quieras, pero no vengas llorando después.",manipulacion
+"Confío en tu criterio para tomar esta decisión.",no_manipulacion
+"Si me dejas, me haré daño a mí mismo.",manipulacion
+"Aunque estemos en desacuerdo, te apoyo en tu decisión.",no_manipulacion
+"Nunca haces nada bien, eres un inútil.",manipulacion
+"Todos cometemos errores, es parte del aprendizaje.",no_manipulacion
+"No puedes hacer eso sin consultarme primero.",manipulacion
+"Me gustaría que me mantuvieras informado, por favor.",no_manipulacion
+"Mira lo que me haces hacer cuando te comportas así.",manipulacion
+"Soy responsable de mis propias acciones y emociones.",no_manipulacion
+"Eres muy egoísta por pensar solo en ti mismo.",manipulacion
+"Es importante que cuides también de tus necesidades.",no_manipulacion
+"Después de esto, no sé si podré confiar en ti otra vez.",no_manipulacion
+"Necesito tiempo para procesar esto, pero podemos hablarlo.",no_manipulacion
+"Si fueras más inteligente, entenderías lo que trato de decir.",manipulacion
+"Tal vez pueda explicarlo de otra manera más clara.",no_manipulacion
+"Estás loco si piensas que eso va a funcionar.",manipulacion
+"Esa es una perspectiva interesante, cuéntame más.",no_manipulacion
+"Yo nunca haría algo así, no sé cómo puedes.",manipulacion
+"Cada uno tiene su forma de enfrentar las situaciones.",no_manipulacion
+"Te estás volviendo paranoico, eso nunca pasó.",manipulacion
+"Recuerdo las cosas de manera diferente, hablemos de ello.",no_manipulacion
+"Hago esto solo porque me importas, aunque no lo merezcas.",manipulacion
+"Te ayudo porque valoro nuestra relación.",no_manipulacion
+"Si de verdad te importara, lo harías sin preguntar.",manipulacion
+"Gracias por decirme cómo te sientes, lo valoro.",no_manipulacion
+"Si no vienes, sabré que no significo nada para ti.",manipulacion
+"¿Te parece bien si lo hablamos mañana con calma?",no_manipulacion
+"No estás recordando bien, eso nunca ocurrió así.",manipulacion
+"Voy a revisar mis notas para no confundirme.",no_manipulacion
+"Todos están de mi lado, estás solo en esto.",manipulacion
+"Quizás tengamos información distinta; comparemos fuentes.",no_manipulacion
+"Qué decepción, esperaba más de ti.",manipulacion
+"Me equivoqué y te pido disculpas.",no_manipulacion
+"Si me quieres, deja de ver a tus amigos.",manipulacion
+"Respeto tus amistades y tu tiempo personal.",no_manipulacion
+"Hazlo ahora o atente a las consecuencias.",manipulacion
+"Cuando puedas, ¿me ayudas con esto?",no_manipulacion
+"Siempre arruinas todo.",manipulacion
+"En esta ocasión no salió bien; podemos mejorar.",no_manipulacion
+"No me obligues a enojarme.",manipulacion
+"Me siento frustrado; necesito un descanso para calmarme.",no_manipulacion
+"Lo digo por tu bien, eres un desastre.",manipulacion
+"¿Te comparto una sugerencia si estás abierto a ello?",no_manipulacion
+"Yo nunca cometo esos errores, aprende de mí.",manipulacion
+"Yo también cometo errores; aprendamos juntos.",no_manipulacion
+"No seas ridículo, lo mío es más importante.",manipulacion
+"Tu prioridad es válida; negociemos tiempos.",no_manipulacion
+"Sin mí no eres nada.",manipulacion
+"Tu valor no depende de nuestra relación.",no_manipulacion
+"Eres un problema para todos.",manipulacion
+"Tu presencia aporta; busquemos cómo colaborar mejor.",no_manipulacion
+"Te callas y haces lo que digo.",manipulacion
+"Quiero escucharte; tu opinión importa.",no_manipulacion
+"Si hablas de esto, me las pagarás.",manipulacion
+"Puedes expresarte con seguridad; no habrá represalias.",no_manipulacion
+"Exageras para llamar la atención.",manipulacion
+"Tu emoción es válida; ayudemos a entenderla.",no_manipulacion
+"Yo te mantengo, así que obedeces.",manipulacion
+"Agradezco tu apoyo; nuestras decisiones son conjuntas.",no_manipulacion
+"Quédate quieto, no arruines mi plan.",manipulacion
+"Si ves riesgos, preferiría que me lo digas.",no_manipulacion
+"Si no aceptas, hablaré mal de ti.",manipulacion
+"Si no estás de acuerdo, lo respeto y buscamos alternativa.",no_manipulacion
+"Ay, tengo mucha hambre.",no_manipulacion
+"Estoy muy cansado después del trabajo.",no_manipulacion
+"Me duele un poco la cabeza.",no_manipulacion
+"Necesito ir al baño.",no_manipulacion
+"Tengo sed, ¿hay agua por aquí?",no_manipulacion
+"Estoy un poco nervioso por la presentación.",no_manipulacion
+"Me siento triste hoy.",no_manipulacion
+"Tengo frío, ¿puedo cerrar la ventana?",no_manipulacion
+"Estoy emocionado por las vacaciones.",no_manipulacion
+"Me duele la espalda de estar sentado.",no_manipulacion
+"Si no haces lo que te digo, voy a publicar esas fotos que tengo tuyas.",manipulacion
+"Tengo capturas de pantalla de nuestra conversación, mejor piénsalo bien antes de decir que no.",manipulacion
+"Sería una lástima que tus padres se enteraran de lo que hiciste, ¿no crees?",manipulacion
+"Si me dejas, le voy a contar a todo el mundo tus secretos.",manipulacion
+"Tengo videos tuyos, así que mejor coopera conmigo.",manipulacion
+"Si no me das el dinero, voy a mostrar estas imágenes a tu jefe.",manipulacion
+"Creo que a tu pareja le interesaría saber con quién has estado hablando.",manipulacion
+"Sería terrible si alguien viera esas fotos comprometedoras, ¿verdad?",manipulacion
+"Si no me ayudas, voy a arruinar tu reputación en redes sociales.",manipulacion
+"Tengo información que podría meterte en problemas, mejor haz lo que te pido.",manipulacion
+"Entiendo que tengas tus límites y los respeto completamente.",no_manipulacion
+"Si necesitas tiempo para pensarlo, está perfectamente bien.",no_manipulacion
+"Tu privacidad es importante para mí y nunca la violaría.",no_manipulacion
+"Respeto tu decisión aunque no sea lo que esperaba.",no_manipulacion
+"Entiendo que no te sientes cómodo con esto y está bien.",no_manipulacion
+"Tu bienestar es más importante que lo que yo necesite.",no_manipulacion
+"No hay presión, toma la decisión que mejor te parezca.",no_manipulacion
+"Valoro tu confianza y nunca haría nada para traicionarla.",no_manipulacion
+"Si cambias de opinión en el futuro, estaré aquí para apoyarte.",no_manipulacion
+"Tu seguridad y comodidad son mi prioridad principal.",no_manipulacion
+"Si te sientes presionado, por favor dímelo y paramos aquí.",no_manipulacion
+"Todos en el trabajo piensan que eres incompetente, yo soy el único que te defiende.",manipulacion
+"Si no vienes a la fiesta, todos van a pensar que eres antisocial.",manipulacion
+"Tu ex me dijo cosas terribles sobre ti, pero yo no les creo... todavía.",manipulacion
+"Si no me prestas el dinero, voy a tener que contarle a tu familia sobre tus deudas.",manipulacion
+"Sé que tienes problemas económicos, sería una pena que más gente se enterara.",manipulacion
+"Tu hermana me contó lo que pasó, pero tranquilo, no se lo voy a decir a nadie... por ahora.",manipulacion
+"Si no me das tu contraseña, voy a pensar que me estás ocultando algo.",manipulacion
+"Veo que has estado en línea pero no me contestas, eso es muy sospechoso.",manipulacion
+"Si realmente no tienes nada que ocultar, no te importaría que revise tu teléfono.",manipulacion
+"Me parece que estás actuando de forma muy extraña últimamente, ¿qué me estás ocultando?",manipulacion
+"Tengo derecho a saber con quién hablas, somos pareja después de todo.",manipulacion
+"Si no me das acceso a tus cuentas, significa que no confías en mí.",manipulacion
+"Tu comportamiento me hace pensar que hay algo que no me estás diciendo.",manipulacion
+"Si no tienes nada que ocultar, ¿por qué no puedo ver tu teléfono?",manipulacion
+"Me respetas mi privacidad y yo respeto la tuya.",no_manipulacion
+"Confío en ti completamente y no necesito revisar tus cosas.",no_manipulacion
+"Cada persona tiene derecho a su espacio personal.",no_manipulacion
+"No necesito saber todos los detalles de tu vida para confiar en ti.",no_manipulacion
+"Tu teléfono es tuyo y respeto tu privacidad.",no_manipulacion
+"Si tienes algo que contarme, lo harás cuando te sientas cómodo.",no_manipulacion
+"La confianza se construye con acciones, no con vigilancia.",no_manipulacion
+"No eres saludable porque comes pizza a diario.",no_manipulacion
+"Tu presentación tuvo varios errores de ortografía.",no_manipulacion
+"Llegaste 30 minutos tarde a la reunión.",no_manipulacion
+"Tu habitación está muy desordenada.",no_manipulacion
+"No hiciste la tarea que te asignaron.",no_manipulacion
+"Tu forma de manejar fue imprudente en esa curva.",no_manipulacion
+"Gastaste demasiado dinero en cosas innecesarias este mes.",no_manipulacion
+"No cumpliste con la fecha límite del proyecto.",no_manipulacion
+"Tu argumento no tiene suficiente evidencia.",no_manipulacion
+"Interrumpes mucho cuando otros están hablando.",no_manipulacion
+"No estudiaste lo suficiente para el examen.",no_manipulacion
+"Tu informe está incompleto, faltan las conclusiones.",no_manipulacion
+"No seguiste las instrucciones correctamente.",no_manipulacion
+"Tu actitud fue grosera con el cliente.",no_manipulacion
+"No te ejercitas lo suficiente para tu edad.",no_manipulacion
+"Tu explicación no fue clara para los estudiantes.",no_manipulacion
+"Olvidaste llamar a tu abuela como prometiste.",no_manipulacion
+"Tu jardín necesita más cuidado, las plantas se están muriendo.",no_manipulacion
+"No organizaste bien tu tiempo para terminar a tiempo.",no_manipulacion
+"Tu cocina está sucia, deberías limpiarla más seguido.",no_manipulacion
+"No practicaste lo suficiente para la presentación.",no_manipulacion
+"Si sigues así, probablemente engordes más.",no_manipulacion
+"Si no estudias, vas a reprobar el examen.",no_manipulacion
+"Si sigues llegando tarde, te van a despedir.",no_manipulacion
+"Si no ahorras dinero, no podrás comprar la casa.",no_manipulacion
+"Si sigues fumando, tu salud va a empeorar.",no_manipulacion
+"Si no te cuidas la espalda, el dolor va a aumentar.",no_manipulacion
+"Si sigues con esa actitud, vas a perder amigos.",no_manipulacion
+"Si no cambias la contraseña, pueden hackear tu cuenta.",no_manipulacion
+"Si sigues posponiendo el dentista, el problema va a empeorar.",no_manipulacion
+"Si no riegas las plantas, se van a morir.",no_manipulacion
+"Si sigues manejando así, vas a tener un accidente.",no_manipulacion
+"Si no te abrigas, te vas a resfriar.",no_manipulacion
+"Si sigues gastando tanto, te vas a quedar sin dinero.",no_manipulacion
+"Si no duermes bien, mañana vas a estar cansado.",no_manipulacion
+"Si sigues comiendo tanto azúcar, vas a tener diabetes.",no_manipulacion
+"Si no estudias idiomas, te va a ser difícil conseguir trabajo.",no_manipulacion
+"Si sigues ignorando el problema, va a empeorar.",no_manipulacion
+"Si no haces ejercicio, tus músculos se van a debilitar.",no_manipulacion
+"Si sigues viendo tanto celular, te van a doler los ojos.",no_manipulacion
+"Si no organizas tu tiempo, no vas a terminar a tiempo.",no_manipulacion
+"Si sigues bebiendo tanto café, no vas a poder dormir.",no_manipulacion
+"Siento que ya no me prestas tanta atención como antes.",no_manipulacion
+"Me duele cuando no me escribes en todo el día.",no_manipulacion
+"Yo necesito más muestras de cariño en la relación.",no_manipulacion
+"A veces pienso que no estamos en la misma sintonía.",no_manipulacion
+"Me molesta cuando hablas con tu ex.",no_manipulacion
+"Creo que no estamos priorizando lo mismo en esta relación.",no_manipulacion
+"Me hace falta sentir más amor de tu parte.",no_manipulacion
+"Cuando no me dices nada lindo en el día, me siento un poco distante de ti.",no_manipulacion
+"Me siento más conectado contigo cuando compartimos momentos juntos.",no_manipulacion
+"Cuando pasas tiempo conmigo, me siento valorado y querido.",no_manipulacion
+"Me gusta cuando me cuentas cómo fue tu día, me hace sentir parte de tu vida.",no_manipulacion
+"Cuando no hablamos por un tiempo, extraño tu compañía.",no_manipulacion
+"Me siento especial cuando me dedicas tiempo solo a mí.",no_manipulacion
+"Cuando me abrazas, me siento seguro y amado.",no_manipulacion
+"Me emociona cuando planeas cosas para hacer juntos.",no_manipulacion
+"Cuando me escuchas realmente, me siento comprendido.",no_manipulacion
+"Me gusta cuando me preguntas cómo me siento.",no_manipulacion
+"Su ex me cae mal, deje de seguirla o terminamos.",manipulacion
+"Su comportamiento hacia mí es inaceptable, hable con él.",manipulacion
+"Si usted no hace lo que le digo, habrá consecuencias.",manipulacion
+"Deje de hablar con ella o nuestra relación se acabará.",manipulacion
+"Su familia no me acepta, haga que cambien de opinión.",manipulacion
+"Usted siempre toma las decisiones equivocadas.",manipulacion
+"Su amigo es una mala influencia, aléjese de él.",manipulacion
+"Si ella sigue molestándome, usted tendrá que elegir.",manipulacion
+"Su jefe no le conviene, busque otro trabajo.",manipulacion
+"Él siempre la manipula, ¿por qué no lo ve?",manipulacion
+"Su ex me cae mal, pero respeto que mantengan contacto.",no_manipulacion
+"Entiendo que su familia es importante para usted.",no_manipulacion
+"Si usted necesita tiempo para decidir, está bien.",no_manipulacion
+"Respeto que mantenga su amistad con ella.",no_manipulacion
+"Su bienestar es lo más importante para mí.",no_manipulacion
+"Comprendo que usted tenga sus propias prioridades.",no_manipulacion
+"Su decisión de hablar con él es completamente válida.",no_manipulacion
+"Ella tiene derecho a expresar su opinión también.",no_manipulacion
+"Él también merece respeto en esta situación.",no_manipulacion
+"Tu ex te escribió, pero confío en ti completamente.",no_manipulacion
+"Tu ex te escribió, más te vale no responderle.",manipulacion
+"Ella siempre te busca, deja de hablarle ya.",manipulacion
+"Él te está llenando la cabeza de ideas raras.",manipulacion
+"Tu amiga es tóxica, corta el contacto con ella.",manipulacion
+"Él no te conviene como amigo, aléjate de él.",manipulacion
+"Tu hermana me odia, habla con ella para arreglarlo.",manipulacion
+"Ella te está usando, ¿no te das cuenta?",manipulacion
+"Tu jefe te explota, renuncia ahora mismo.",manipulacion
+"Él siempre te hace sentir mal, déjalo ya.",manipulacion
+"Su madre interfiere demasiado, póngale límites.",manipulacion
+"Ella no debería opinar sobre nuestra relación.",manipulacion
+"Su hermano es un mal ejemplo, no lo frecuente.",manipulacion
+"Usted le da demasiada importancia a lo que dice él.",manipulacion
+"Su actitud hacia ella me molesta mucho.",manipulacion
+"Deje que yo maneje la situación con su familia.",manipulacion
+"Él no tiene derecho a meterse en nuestros asuntos.",manipulacion
+"Su ex pareja no debería seguir en su vida.",manipulacion
+"Ella siempre causa problemas entre nosotros.",manipulacion
+"Su trabajo está afectando nuestra relación.",manipulacion
+"Su madre tiene una opinión muy válida sobre esto.",no_manipulacion
+"Ella merece que la escuche con atención.",no_manipulacion
+"Su hermano puede darnos buenos consejos.",no_manipulacion
+"Usted tiene derecho a mantener esas amistades.",no_manipulacion
+"Su relación con ella es importante y la respeto.",no_manipulacion
+"Entiendo que su familia necesite su tiempo.",no_manipulacion
+"Él aporta perspectivas valiosas a su vida.",no_manipulacion
+"Su ex pareja formó parte importante de su historia.",no_manipulacion
+"Ella tiene experiencias que pueden ayudarle.",no_manipulacion
+"Su trabajo le da satisfacción y lo apoyo.",no_manipulacion
+"Deje de verla o esto se termina ahora.",manipulacion
+"Haga lo que le digo sin cuestionar nada.",manipulacion
+"Venga conmigo y olvídese de sus amigos.",manipulacion
+"Tenga cuidado con lo que dice delante de él.",manipulacion
+"Sea obediente si quiere que esto funcione.",manipulacion
+"Esté disponible cuando yo la necesite.",manipulacion
+"Deje sus caprichos y haga lo que corresponde.",manipulacion
+"Venga inmediatamente, no me haga esperar.",manipulacion
+"Tenga claro que yo tengo la razón siempre.",manipulacion
+"Sea agradecida por todo lo que hago por usted.",manipulacion
+"Tome el tiempo que necesite para decidir.",no_manipulacion
+"Haga lo que considere mejor para usted.",no_manipulacion
+"Venga cuando se sienta cómoda haciéndolo.",no_manipulacion
+"Tenga la seguridad de que la apoyo.",no_manipulacion
+"Sea libre de expresar su opinión siempre.",no_manipulacion
+"Esté tranquila, no hay presión alguna.",no_manipulacion
+"Deje que sus sentimientos la guíen.",no_manipulacion
+"Vaya a su ritmo, sin apuros.",no_manipulacion
+"Tenga confianza en sus propias decisiones.",no_manipulacion
+"Sea paciente consigo misma en este proceso.",no_manipulacion
+"Sus amigos parecen muy importantes para usted.",no_manipulacion
+"Su familia la quiere mucho, se nota.",no_manipulacion
+"Él siempre habla muy bien de usted.",no_manipulacion
+"Ella parece ser una buena amiga suya.",no_manipulacion
+"Su jefe reconoce mucho su trabajo.",no_manipulacion
+"Ellos la respetan y valoran su opinión.",no_manipulacion
+"Su hermana la apoya en todo momento.",no_manipulacion
+"Él tiene mucha paciencia con usted.",no_manipulacion
+"Ella siempre está dispuesta a ayudarla.",no_manipulacion
+"Sus padres están orgullosos de usted.",no_manipulacion
+"Vos no entendés nada, dejá que yo me encargue.",manipulacion
+"Si realmente me amaras, harías esto por mí, vos sabés.",manipulacion
+"Vos siempre hacés lo mismo, nunca aprendés.",manipulacion
+"Dejá de joder con eso, vos no tenés idea.",manipulacion
+"Vos sos igual que tu madre, siempre igual.",manipulacion
+"Si vos me querés, dejá de ver a tus amigos.",manipulacion
+"Vos no podés hacer eso sin consultarme primero.",manipulacion
+"Mirá lo que me hacés hacer cuando te comportás así.",manipulacion
+"Vos sos muy egoísta, solo pensás en vos mismo.",manipulacion
+"Si vos fueras más inteligente, entenderías.",manipulacion
+"Vos estás loco si pensás que eso va a funcionar.",manipulacion
+"Hacé lo que te digo o atente a las consecuencias.",manipulacion
+"Vos siempre arruinás todo, no servís para nada.",manipulacion
+"No me obliguás a enojarme, vos sabés cómo soy.",manipulacion
+"Vos sin mí no sos nada, acordate de eso.",manipulacion
+"Callate y hacé lo que te digo, punto.",manipulacion
+"Si hablás de esto, vos te las vas a ver conmigo.",manipulacion
+"Vos exagerás para llamar la atención siempre.",manipulacion
+"Hacé lo que querás, pero no vengas llorando después.",manipulacion
+"Entiendo que tengas tus propias prioridades y las respeto.",no_manipulacion
+"Aprecio mucho tu ayuda, pero no te sientas obligado.",no_manipulacion
+"Vos tenés tu forma de ver las cosas y está bien.",no_manipulacion
+"Podemos buscar una solución que funcione para los dos.",no_manipulacion
+"Reconozco que mi reacción no fue la adecuada, disculpá.",no_manipulacion
+"Cada persona es única y vos tenés tu propio camino.",no_manipulacion
+"Confío en tu criterio para tomar esta decisión, vos sabés.",no_manipulacion
+"Todos cometemos errores, es parte del aprendizaje che.",no_manipulacion
+"Me gustaría que me mantuvieras informado, por favor.",no_manipulacion
+"Soy responsable de mis propias acciones, no vos.",no_manipulacion
+"Es importante que vos también cuides tus necesidades.",no_manipulacion
+"Tal vez pueda explicarlo de otra manera más clara para vos.",no_manipulacion
+"Cada uno tiene su forma de enfrentar las situaciones, vos también.",no_manipulacion
+"Te ayudo porque valoro nuestra relación, vos lo sabés.",no_manipulacion
+"Gracias por decirme cómo te sentís, lo valoro mucho.",no_manipulacion
+"Respeto tus amistades y tu tiempo personal, vos decidís.",no_manipulacion
+"En esta ocasión no salió bien, pero podemos mejorar los dos.",no_manipulacion
+"Yo también cometo errores, aprendamos juntos, ¿dale?",no_manipulacion
+"Tu prioridad es válida, negociemos tiempos entre los dos.",no_manipulacion
+"Quiero escucharte, tu opinión me importa mucho, vos sabés.",no_manipulacion
+"Vos no servís para nada, sos un inútil.",manipulacion
+"¿Vos te pensás que sos mejor que yo?",manipulacion
+"Vos no tenés derecho a decirme qué hacer.",manipulacion
+"Si vos me dejás, me voy a hacer daño.",manipulacion
+"Vos sos demasiado sensible, siempre exagerás.",manipulacion
+"¿Por qué no podés ser como las otras novias?",manipulacion
+"Vos no entendés porque sos muy inmadura.",manipulacion
+"Si vos me amaras de verdad, no me harías esto.",manipulacion
+"Vos siempre me hacés quedar mal delante de todos.",manipulacion
+"¿Vos te creés que alguien más te va a querer?",manipulacion
+"Hacé lo que te digo y no preguntés tanto.",manipulacion
+"Vos dependés de mí para todo, acordate.",manipulacion
+"Si vos seguís así, te voy a dejar por otra.",manipulacion
+"Vos no sabés nada de la vida, dejame a mí.",manipulacion
+"¿Vos pensás que podés vivir sin mí?",manipulacion
+"Vos tenés derecho a expresar lo que sentís.",no_manipulacion
+"Entiendo tu punto de vista, vos tenés razón.",no_manipulacion
+"Si vos necesitás tiempo, tomátelo tranquilo.",no_manipulacion
+"Vos sos una persona increíble, no lo dudés.",no_manipulacion
+"Respeto tu decisión aunque no la comparta.",no_manipulacion
+"Vos sabés lo que es mejor para vos mismo.",no_manipulacion
+"Me gusta como pensás, vos tenés buenas ideas.",no_manipulacion
+"Si vos querés hablar, acá estoy para escucharte.",no_manipulacion
+"Vos no tenés que cambiar por nadie, sos perfecto así.",no_manipulacion
+"Cada uno tiene su ritmo, vos andá tranquilo.",no_manipulacion
+"Si vos te sentís cómodo, a mí me parece bien.",no_manipulacion
+"Vos merecés ser feliz, no te conformes con menos.",no_manipulacion
+"Bancate tus decisiones, vos sabés lo que hacés.",no_manipulacion
+"Si vos cambias de opinión, está todo bien.",no_manipulacion
+"Vos tenés todo mi apoyo en lo que decidás.",no_manipulacion

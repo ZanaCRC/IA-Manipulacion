@@ -1,0 +1,105 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# =========================
+# PyTorch / Transformers (modelos)
+# =========================
+*.pth
+*.pt
+*.bin
+*.ckpt
+*.h5
+*.hdf5
+
+# Modelos entrenados (no versionar)
+models/modelo_manipulacion/
+
+# =========================
+# Embeddings y outputs grandes
+# =========================
+embeddings/
+*.npy
+*.npz
+*.parquet
+*.feather
+
+# Embeddings TSV generados (no dataset)
+embeddings*.tsv
+*_vectors.tsv
+*_metadata.tsv
+*_completo.tsv
+
+# =========================
+# Logs y resultados
+# =========================
+logs/
+results/
+*.log
+wandb/
+
+# =========================
+# IDE / OS
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/
+
+# =========================
+# Configuración local
+# =========================
+config.local.py
+.env
+.env.local
+
+# =========================
+# Archivos temporales
+# =========================
+*.tmp
+*.temp
+*.bak
+*.cache
